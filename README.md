@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1390-average-selling-price](https://github.com/RahullSainii/DSA/tree/master/1390-average-selling-price) |
 | [1415-students-and-examinations](https://github.com/RahullSainii/DSA/tree/master/1415-students-and-examinations) |
 | [1509-replace-employee-id-with-the-unique-identifier](https://github.com/RahullSainii/DSA/tree/master/1509-replace-employee-id-with-the-unique-identifier) |
+| [1667-fix-names-in-a-table](https://github.com/RahullSainii/DSA/tree/master/1667-fix-names-in-a-table) |
 | [1724-customer-who-visited-but-did-not-make-any-transactions](https://github.com/RahullSainii/DSA/tree/master/1724-customer-who-visited-but-did-not-make-any-transactions) |
 | [1729-find-followers-count](https://github.com/RahullSainii/DSA/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/RahullSainii/DSA/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
